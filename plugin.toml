@@ -1,0 +1,17 @@
+[plugin]
+name = "sam3"
+version = "1.0.0"
+description = "SAM 3 (Segment Anything Model 3) for text/click-prompted Gaussian selection"
+author = "LichtFeld"
+min_lichtfeld_version = "1.0.0"
+
+[dependencies]
+packages = [
+    "sam3>=0.1.2",
+    "torch>=2.0.0",
+    "numpy>=1.26.0",
+]
+
+[lifecycle]
+auto_start = true
+hot_reload = true
